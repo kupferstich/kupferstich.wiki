@@ -14,6 +14,7 @@ Linksammlung:
 * https://github.com/odyniec/imgareaselect
 * http://www.almogbaku.com/imageMask/ schöne Effekte bei Bildern
 * http://aeqdev.com/tools/js/abigimage/ Nachladen großer Bilder aus Gallerie
+* https://iamceege.github.io/tooltipster/ Tooltips für image maps
 
 
 ### To Test
@@ -22,6 +23,7 @@ Linksammlung:
 * https://codecanyon.net/item/imagelinks-jquery-interactive-image-with-builder/16270692?ref=gavin_matters
 * https://github.com/ajarunthomas/bringins Einblenden von Text nach einem click
 * https://github.com/fahrenheit-marketing/jquery-canvas-area-draw Bereiche im Bild markieren
+* https://github.com/jamietre/imagemapster
 
 ### Audio
 * http://www.waudjs.com/
