@@ -8,10 +8,20 @@ Linksammlung:
 * http://w2ui.com/web/home (interessantes Pop Up vorhanden)
 * https://camwiegert.github.io/baffle/ (witziger Effekt einen verdeckten Text anzuzeigen)
 * http://nosir.github.io/cleave.js/ Formatierung der Eingabe innerhalb input
+* http://tether.io/ Positionierung in einer Seite
+* http://robinparisi.github.io/tingle/ Simple Modal (Seite in Seite bei Click)
+* http://avirtum.com/demo/effectless/ CSS Effekte
+* https://github.com/odyniec/imgareaselect
+* http://www.almogbaku.com/imageMask/ schöne Effekte bei Bildern
+* http://aeqdev.com/tools/js/abigimage/ Nachladen großer Bilder aus Gallerie
+
 
 ### To Test
 
 * http://bootstraptour.com/ 
+* https://codecanyon.net/item/imagelinks-jquery-interactive-image-with-builder/16270692?ref=gavin_matters
+* https://github.com/ajarunthomas/bringins Einblenden von Text nach einem click
+* https://github.com/fahrenheit-marketing/jquery-canvas-area-draw Bereiche im Bild markieren
 
 ### Audio
 * http://www.waudjs.com/
