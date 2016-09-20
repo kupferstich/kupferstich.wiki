@@ -15,6 +15,8 @@ Linksammlung:
 * http://www.almogbaku.com/imageMask/ schöne Effekte bei Bildern
 * http://aeqdev.com/tools/js/abigimage/ Nachladen großer Bilder aus Gallerie
 * https://iamceege.github.io/tooltipster/ Tooltips für image maps
+* http://bashooka.com/coding/35-useful-jquery-tooltip-plugins-tutorials/
+* http://bashooka.com/coding/powerful-jquery-image-map-plugins/
 
 
 ### To Test
