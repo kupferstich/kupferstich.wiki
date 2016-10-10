@@ -18,6 +18,10 @@ Linksammlung:
 * http://bashooka.com/coding/35-useful-jquery-tooltip-plugins-tutorials/
 * http://bashooka.com/coding/powerful-jquery-image-map-plugins/
 
+### PopUps
+* http://qtip2.com/demos
+* http://onehackoranother.com/projects/jquery/tipsy/
+* https://css-tricks.com/bubble-point-tooltips-with-css3-jquery/
 
 ### To Test
 
